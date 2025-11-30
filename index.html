@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevPortfolio | Advanced Web Developer</title>
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="header">
+        <a href="#home" class="logo">Dev<span class="highlight">Portfolio</span>.</a>
+
+        <nav class="navbar">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        
+    </header>
+
+    <!-- Hero Section -->
+    <section class="home" id="home">
+        <div class="home-content scroll-reveal">
+            <h3>Hello, It's Me</h3>
+            <h1>Azlal Mehboob</h1>
+            <h3>And I'm a <span class="multiple-text"></span></h3>
+            <p>I build interactive, scalable, and modern web applications using the latest technologies. Let's turn your ideas into digital reality.</p>
+            
+            <div class="social-media">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+            </div>
+
+            <div class="cta-buttons">
+                <a href="#contact" class="btn">Hire Me</a>
+                <a href="#projects" class="btn btn-secondary">View Projects</a>
+            </div>
+        </div>
+
+        <div class="home-img scroll-reveal">
+            <!-- Replace with your image -->
+            <img src="" alt="ource Error">
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+      
+
+        <div class="about-content scroll-reveal">
+            <h2 class="heading">About <span class="highlight">Me</span></h2>
+            <h3>Frontend & UI/UX Developer</h3>
+            <p>I am a passionate developer with a knack for creating elegant solutions in the least amount of time. With a background in Computer Science and years of hands-on experience, I specialize in building responsive websites and web applications.</p>
+            
+            <div class="stats-container">
+                <div class="stat-box">
+                    <h3 data-target="50">9</h3>
+                    <p>Projects Done</p>
+                </div>
+                <div class="stat-box">
+                    <h3 data-target="30">8</h3>
+                    <p>Happy Clients</p>
+                </div>
+                <div class="stat-box">
+                    <h3 data-target="5">1</h3>
+                    <p>Years Exp.</p>
+                </div>
+            </div>
+
+            <a href="#" class="btn">Read More</a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <h2 class="heading">My <span class="highlight">Services</span></h2>
+
+        <div class="services-container">
+            <div class="service-box scroll-reveal">
+                <i class="fas fa-code"></i>
+                <h3>Web Development</h3>
+                <p>Building fast, responsive, and secure websites using modern frameworks like React and Vue.</p>
+                <a href="#" class="btn btn-sm">Read More</a>
+            </div>
+
+            <div class="service-box scroll-reveal">
+                <i class="fas fa-paint-brush"></i>
+                <h3>UI/UX Design</h3>
+                <p>Designing intuitive user interfaces and seamless user experiences with Figma and Adobe XD.</p>
+                <a href="#" class="btn btn-sm">Read More</a>
+            </div>
+
+            <div class="service-box scroll-reveal">
+                <i class="fas fa-shopping-cart"></i>
+                <h3>E-Commerce</h3>
+                <p>Full-stack e-commerce solutions with payment gateway integration and dashboard management.</p>
+                <a href="#" class="btn btn-sm">Read More</a>
+            </div>
+            
+            
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+        <h2 class="heading">My <span class="highlight">Skills</span></h2>
+        
+        <div class="skills-container">
+            <div class="skill-group scroll-reveal">
+                <h3>Frontend</h3>
+                <div class="skill-bar">
+                    <div class="info">
+                        <span>HTML & CSS</span>
+                        <span>95%</span>
+                    </div>
+                    <div class="bar"><span class="html"></span></div>
+                </div>
+                <div class="skill-bar">
+                    <div class="info">
+                        <span>JavaScript</span>
+                        <span>85%</span>
+                    </div>
+                    <div class="bar"><span class="js"></span></div>
+                </div>
+                <div class="skill-bar">
+                    <div class="info">
+                        <span>React JS</span>
+                        <span>80%</span>
+                    </div>
+                    <div class="bar"><span class="react"></span></div>
+                </div>
+            </div>
+
+            <div class="skill-group scroll-reveal">
+                <h3>Backend & Tools</h3>
+                <div class="skill-badges">
+                    <span class="badge"><i class="fab fa-node"></i> Node.js</span>
+                    <span class="badge"><i class="fab fa-python"></i> Python</span>
+                    <span class="badge"><i class="fab fa-git-alt"></i> Git</span>
+                    <span class="badge"><i class="fab fa-figma"></i> Figma</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <h2 class="heading">Latest <span class="highlight">Projects</span></h2>
+
+        <div class="project-filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="ui">UI/UX</button>
+            <button class="filter-btn" data-filter="web">Web App</button>
+            <button class="filter-btn" data-filter="ecom">E-Commerce</button>
+        </div>
+
+        <div class="projects-container">
+            <!-- Project 1 -->
+            <div class="project-card scroll-reveal" data-category="ecom">
+                <img src="https://media.geeksforgeeks.org/wp-content/uploads/20240409180455/ecommerce-Website-Project.webp" alt="Project 1">
+                <div class="project-layer">
+                    <h4> E-Shop</h4>
+                    <p>A full-stack e-commerce store with stripe payment.</p>
+                    <div class="tech-stack">
+                        <span>Html</span><span>Css</span><span>JavaScript</span>
+                    </div>
+                    <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-card scroll-reveal" data-category="web">
+                <img src="https://cdn.dribbble.com/userupload/43623846/file/original-fbf2cd13736c992086173cc0d1bd0f1b.png?resize=1600x1200&vertical=center" alt="Project 2">
+                <div class="project-layer">
+                    <h4>Crypto Dashboard</h4>
+                    <p>Real-time crypto currency tracker dashboard.</p>
+                    <div class="tech-stack">
+                        <span>Html</span><span>API</span><span>Chart.js</span>
+                    </div>
+                    <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+
+             <!-- Project 3 -->
+             <div class="project-card scroll-reveal" data-category="ui">
+                <img src="https://agencyanalytics.com/_next/image?url=https%3A%2F%2Fimages.ctfassets.net%2Fdfcvkz6j859j%2F6RNWGrNQJNHcZrSPzkgmUc%2F59db061a3cebccb0f2dbcddddae44e8b%2Fthe-art-of-agency-project-management.png&w=1080&q=75" alt="Project 3">
+                <div class="project-layer">
+                    <h4>Agency Landing</h4>
+                    <p>High converting landing page for digital agency.</p>
+                    <div class="tech-stack">
+                        <span>HTML</span><span>Css</span><span>JavaScript</span>
+                    </div>
+                    <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+
+             <!-- Project 4 (More can be added) -->
+             <div class="project-card scroll-reveal" data-category="web">
+                <img src="https://riseuplabs.com/wp-content/uploads/2022/05/social-media-app-development-article-inner-thumbnail.jpg" alt="Project 4">
+                <div class="project-layer">
+                    <h4>Social Media App</h4>
+                    <p>Fully functioned Social Media app</p>
+                    <div class="tech-stack">
+                        <span>Html</span><span>Css</span><span>JavaScript</span>
+                    </div>
+                    <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <!-- Achievements (Extra) -->
+    <section class="achievements">
+        <h2 class="heading">My <span class="highlight">Certificates</span></h2>
+        <div class="cert-grid">
+            <div class="cert-card scroll-reveal"><i class="fas fa-certificate"></i> <h4>AWS Certified Developer</h4></div>
+            <div class="cert-card scroll-reveal"><i class="fas fa-certificate"></i> <h4>Google UX Design</h4></div>
+            <div class="cert-card scroll-reveal"><i class="fas fa-trophy"></i> <h4>Hackathon Winner 2023</h4></div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials" id="testimonials">
+        <h2 class="heading">Client <span class="highlight">Reviews</span></h2>
+        
+        <div class="testimonial-wrapper scroll-reveal">
+            <div class="testimonial-container" id="testimonial-slider">
+                <!-- Slide 1 -->
+                <div class="testimonial-slide active">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/9/99/Sample_User_Icon.png" alt="Client">
+                    <h3>Sarah Johnson</h3>
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p>"Absolutely amazing work! The website is faster than we expected and the design is top-notch."</p>
+                </div>
+                <!-- Slide 2 -->
+                <div class="testimonial-slide">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/9/99/Sample_User_Icon.png" alt="Client">
+                    <h3>Mark Smith</h3>
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p>"Professional, communicative, and skilled. Solved our backend issues in record time."</p>
+                </div>
+            </div>
+            <div class="slider-controls">
+                <div class="slider-btn prev-btn"><i class="fas fa-chevron-left"></i></div>
+                <div class="slider-btn next-btn"><i class="fas fa-chevron-right"></i></div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <h2 class="heading">Contact <span class="highlight">Me</span></h2>
+
+        <form action="#" class="scroll-reveal">
+            <div class="input-box">
+                <input type="text" placeholder="Full Name">
+                <input type="email" placeholder="Email Address">
+            </div>
+            <div class="input-box">
+                <input type="number" placeholder="Mobile Number">
+                <input type="text" placeholder="Email Subject">
+            </div>
+            <textarea name="" id="" cols="30" rows="10" placeholder="Your Message"></textarea>
+            <input type="submit" value="Send Message" class="btn">
+        </form>
+    </section>
+
+   
+
+    <!-- JS -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
